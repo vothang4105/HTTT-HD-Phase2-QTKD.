@@ -1,0 +1,47 @@
+@HostAddress = http://localhost:5068
+
+### 1. Lấy danh sách khách hàng (Customer)
+GET {{HostAddress}}/api/customers
+Accept: application/json
+
+###
+
+### 2. Lấy chi tiết khách hàng theo ID = 1 (Công ty Minh Phát)
+GET {{HostAddress}}/api/customers/1
+Accept: application/json
+
+###
+
+### 3. Lấy chi tiết khách hàng không tồn tại (Test Exception Handler 404)
+GET {{HostAddress}}/api/customers/999
+Accept: application/json
+
+###
+
+### 4. Lấy danh sách hợp đồng (Contract)
+GET {{HostAddress}}/api/contracts
+Accept: application/json
+
+###
+
+### 5. Lấy chi tiết hợp đồng theo ID = 1 (HD-2026-018 - Draft)
+GET {{HostAddress}}/api/contracts/1
+Accept: application/json
+
+###
+
+### 6. Lấy chi tiết hợp đồng không tồn tại (Test Exception Handler 404)
+GET {{HostAddress}}/api/contracts/999
+Accept: application/json
+
+###
+
+### 7. Lấy danh sách bảng giá dịch vụ kèm chi tiết đơn giá
+GET {{HostAddress}}/api/pricelists
+Accept: application/json
+
+###
+
+### 8. Lấy chi tiết bảng giá theo ID = 1
+GET {{HostAddress}}/api/pricelists/1
+Accept: application/json
