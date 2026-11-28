@@ -18,3 +18,7 @@ Desktop.ini
 appsettings.*.json
 !appsettings.Development.json
 !appsettings.json
+
+## Local docs / assignment files (not pushed to repo)
+TH_Phase2_QTKD.pdf
+docs/DEMO_SCRIPT_WEEK05.md
