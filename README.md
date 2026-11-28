@@ -8,8 +8,6 @@
 
 ## 1. Cấu trúc Thư mục Dự án
 
-Dự án được tổ chức theo quy định chung cho toàn bộ Phase 2 (Tuần 05 đến 07):
-
 ```text
 Phase 2/
 ├── src/
@@ -45,40 +43,38 @@ Phase 2/
 
 ---
 
-## 3. Hướng dẫn Cài đặt & Chạy Dự án
+## 3. Hướng dẫn Cài đặt, Chạy và Thử API
 
-### Bước 1: Cấu hình Chuỗi kết nối Database
-Mở file [appsettings.json](file:///d:/HCMUS/Năm%204/HTTT%20HĐ/Lab/Phase%202/src/QTKD.Api/appsettings.json) và điều chỉnh thông tin tài khoản PostgreSQL của bạn (nếu có mật khẩu):
+### Bước 1: Cấu hình Database PostgreSQL
+Mở [src/QTKD.Api/appsettings.json](src/QTKD.Api/appsettings.json) (hoặc tạo `src/QTKD.Api/appsettings.Local.json` / dùng `dotnet user-secrets` để không đưa mật khẩu lên Git) và cập nhật chuỗi kết nối tới PostgreSQL của bạn:
 
 ```json
 "ConnectionStrings": {
-  "DefaultConnection": "Host=localhost;Port=5432;Database=qtkddb;Username=postgres;Password=mat_khau_cua_ban"
+  "DefaultConnection": "Host=localhost;Port=5432;Database=qtkddb;Username=postgres;Password=MAT_KHAU_CUA_BAN"
 }
 ```
 
-> **Lưu ý:** Không commit mật khẩu cá nhân lên Git. Khi nộp bài hoặc đẩy lên remote repository, hãy xóa phần `Password=...` hoặc sử dụng biến môi trường/User Secrets.
+> **Lưu ý:** Không commit mật khẩu cá nhân lên Git.
 
-### Bước 2: Khởi tạo Cơ sở Dữ liệu & Nạp Dữ liệu Mẫu
+### Bước 2: Chạy Migration tạo bảng và nạp dữ liệu mẫu
+Tại thư mục gốc của repository, chạy lệnh:
+```bash
+dotnet ef database update --project src/QTKD.Api
+```
+*(Hoặc tạo database `qtkddb` rồi chạy trực tiếp script SQL trong [docs/database/InitialCreate.sql](docs/database/InitialCreate.sql)).*
 
-Bạn có thể chọn **1 trong 2 cách** sau:
-
-* **Cách 1: Sử dụng EF Core Migration (Khuyến nghị)**  
-  Mở terminal tại thư mục gốc và chạy:
-  ```bash
-  dotnet ef database update --project src/QTKD.Api
-  ```
-
-* **Cách 2: Chạy trực tiếp Script SQL**  
-  Tạo database `qtkddb` trong pgAdmin hoặc `psql`, sau đó mở và chạy toàn bộ nội dung file script đã sinh sẵn tại:
-  `docs/database/InitialCreate.sql`
-
-### Bước 3: Khởi động Ứng dụng Web API
+### Bước 3: Khởi động Web API
 ```bash
 dotnet run --project src/QTKD.Api
 ```
+Sau khi ứng dụng khởi động thành công, mở trình duyệt truy cập Swagger UI tại:
+* `http://localhost:5068/swagger`
 
-Sau khi khởi động, truy cập giao diện Swagger UI để tương tác với API tại:
-* 👉 **`http://localhost:5068/swagger`**
+### Bước 4: Thử hai Endpoint chính
+Trên Swagger UI (hoặc dùng file [src/QTKD.Api/QTKD.Api.http](src/QTKD.Api/QTKD.Api.http)):
+1. Gọi **`GET /api/customers`** → nhấn *Try it out* → *Execute* → kiểm tra trả về `200 OK` cùng danh sách 2 khách hàng mẫu.
+2. Gọi **`GET /api/contracts/{id}`** với `id = 1` → nhấn *Execute* → kiểm tra trả về `200 OK` cùng hợp đồng `HD-2026-018` trạng thái `Draft` và thông tin khách hàng `Công ty TNHH Minh Phát`.
+3. Đối chiếu kết quả JSON trả về với dữ liệu trong bảng `"Customers"` và `"Contracts"` của PostgreSQL.
 
 ---
 
@@ -115,22 +111,3 @@ Hệ thống đã tự động nạp sẵn dữ liệu ban đầu vào database 
   * Mục 2: Mã dịch vụ `SRV-WAREHOUSE-01` (Lưu kho tiêu chuẩn theo m3/tháng) - Đơn giá: `350,000 VND`.
 
 ---
-
-## 6. Hướng dẫn Kiểm tra và Lấy Minh chứng Nộp bài (Tuần 05)
-
-Theo mục **3.4 của đề bài**, sinh viên cần chuẩn bị các minh chứng sau:
-
-1. **Link Git Repository:**
-   - Đảm bảo repo có đầy đủ mã nguồn trong `src/QTKD.Api`, thư mục `Migrations/`, sơ đồ trong `docs/` và file `README.md` này.
-2. **Ảnh chụp hoặc Video ngắn:**
-   - **Thao tác 1:** Mở Swagger UI (`http://localhost:5068/swagger`) hoặc dùng file [QTKD.Api.http](file:///d:/HCMUS/Năm%204/HTTT%20HĐ/Lab/Phase%202/src/QTKD.Api/QTKD.Api.http) gửi request:
-     - `GET /api/customers`
-     - `GET /api/contracts/1`
-   - **Thao tác 2:** Mở giao diện cơ sở dữ liệu (pgAdmin / DBeaver / terminal psql) chạy câu lệnh:
-     ```sql
-     SELECT * FROM "Customers";
-     SELECT * FROM "Contracts";
-     ```
-   - **Thao tác 3:** Đặt 2 cửa sổ cạnh nhau để quay video hoặc chụp ảnh đối chiếu dữ liệu trả về từ API trùng khớp với dữ liệu thực tế trong PostgreSQL.
-3. **Sơ đồ Thành phần Solution:**
-   - Tham khảo và đính kèm sơ đồ tại [docs/ARCHITECTURE.md](file:///d:/HCMUS/Năm%204/HTTT%20HĐ/Lab/Phase%202/docs/ARCHITECTURE.md).
