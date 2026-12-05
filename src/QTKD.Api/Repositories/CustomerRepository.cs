@@ -27,4 +27,22 @@ public class CustomerRepository : ICustomerRepository
             .AsNoTracking()
             .FirstOrDefaultAsync(c => c.Id == id);
     }
+
+    public async Task<Customer?> GetByIdForUpdateAsync(int id)
+    {
+        return await _context.Customers
+            .FirstOrDefaultAsync(c => c.Id == id);
+    }
+
+    public async Task<Customer> AddAsync(Customer customer)
+    {
+        _context.Customers.Add(customer);
+        await _context.SaveChangesAsync();
+        return customer;
+    }
+
+    public async Task SaveChangesAsync()
+    {
+        await _context.SaveChangesAsync();
+    }
 }

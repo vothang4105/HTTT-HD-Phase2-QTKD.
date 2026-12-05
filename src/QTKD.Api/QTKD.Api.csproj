@@ -1,10 +1,11 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>QTKD.Api</RootNamespace>
+    <UserSecretsId>74732337-bbb0-45b9-8d97-2352037bb9b1</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>

@@ -1,47 +1,180 @@
 @HostAddress = http://localhost:5068
 
-### 1. Lấy danh sách khách hàng (Customer)
+### =====================================================
+### A. CUSTOMER APIs
+### =====================================================
+
+### 1. Lấy danh sách khách hàng
 GET {{HostAddress}}/api/customers
 Accept: application/json
 
-###
-
-### 2. Lấy chi tiết khách hàng theo ID = 1 (Công ty Minh Phát)
+### 2. Lấy chi tiết khách hàng theo ID = 1
 GET {{HostAddress}}/api/customers/1
 Accept: application/json
 
-###
+### 3. Tạo mới khách hàng hợp lệ (201 Created)
+POST {{HostAddress}}/api/customers
+Content-Type: application/json
 
-### 3. Lấy chi tiết khách hàng không tồn tại (Test Exception Handler 404)
-GET {{HostAddress}}/api/customers/999
-Accept: application/json
+{
+  "name": "Công ty TNHH Thương mại Hoàng Long",
+  "email": "contact@hoanglong.vn",
+  "phone": "0912345678",
+  "address": "789 Điện Biên Phủ, Q.3, TP.HCM"
+}
 
-###
+### 4. Tạo khách hàng thiếu tên bắt buộc (400 Bad Request)
+POST {{HostAddress}}/api/customers
+Content-Type: application/json
 
-### 4. Lấy danh sách hợp đồng (Contract)
-GET {{HostAddress}}/api/contracts
-Accept: application/json
+{
+  "name": "",
+  "email": "missing-name@example.vn"
+}
 
-###
+### 5. Cập nhật khách hàng (200 OK)
+PUT {{HostAddress}}/api/customers/3
+Content-Type: application/json
 
-### 5. Lấy chi tiết hợp đồng theo ID = 1 (HD-2026-018 - Draft)
-GET {{HostAddress}}/api/contracts/1
-Accept: application/json
+{
+  "name": "Công ty TNHH Thương mại Hoàng Long (Cập nhật)",
+  "status": "Active",
+  "email": "sales@hoanglong.vn",
+  "phone": "0912345999",
+  "address": "789 Điện Biên Phủ, Q.3, TP.HCM"
+}
 
-###
+### =====================================================
+### B. PRICING APIs (PriceList & PriceItem)
+### =====================================================
 
-### 6. Lấy chi tiết hợp đồng không tồn tại (Test Exception Handler 404)
-GET {{HostAddress}}/api/contracts/999
-Accept: application/json
-
-###
-
-### 7. Lấy danh sách bảng giá dịch vụ kèm chi tiết đơn giá
+### 6. Lấy danh sách bảng giá
 GET {{HostAddress}}/api/pricelists
 Accept: application/json
 
-###
+### 7. Tạo mới bảng giá (201 Created)
+POST {{HostAddress}}/api/pricelists
+Content-Type: application/json
 
-### 8. Lấy chi tiết bảng giá theo ID = 1
-GET {{HostAddress}}/api/pricelists/1
+{
+  "name": "Bảng giá dịch vụ Logistics mở rộng Q2/2026",
+  "effectiveDate": "2026-04-01T00:00:00Z",
+  "status": "Active"
+}
+
+### 8. Xem danh sách PriceItem theo bảng giá Id = 1
+GET {{HostAddress}}/api/pricelists/1/items
+Accept: application/json
+
+### 9. Thêm PriceItem hợp lệ vào bảng giá Id = 1 (201 Created)
+POST {{HostAddress}}/api/pricelists/1/items
+Content-Type: application/json
+
+{
+  "serviceCode": "SRV-PACK-01",
+  "serviceName": "Đóng gói và dán nhãn hàng hóa tiêu chuẩn",
+  "unitPrice": 150000
+}
+
+### 10. Thêm PriceItem đơn giá <= 0 (422 Unprocessable Entity)
+POST {{HostAddress}}/api/pricelists/1/items
+Content-Type: application/json
+
+{
+  "serviceCode": "SRV-ERR-01",
+  "serviceName": "Dịch vụ lỗi đơn giá",
+  "unitPrice": 0
+}
+
+### =====================================================
+### C. CONTRACT & DEMO LUỒNG TUẦN 06 (US03 / CTR-01..03)
+### =====================================================
+
+### 11. Lấy danh sách hợp đồng
+GET {{HostAddress}}/api/contracts
+Accept: application/json
+
+### 12. Lấy chi tiết hợp đồng theo ID = 1
+GET {{HostAddress}}/api/contracts/1
+Accept: application/json
+
+### 13. Thử tạo hợp đồng trực tiếp ở trạng thái Approved -> Bị từ chối CTR-03 (422)
+POST {{HostAddress}}/api/contracts
+Content-Type: application/json
+
+{
+  "contractNo": "HD-2026-ERR-01",
+  "customerId": 1,
+  "startDate": "2026-05-01T00:00:00Z",
+  "endDate": "2027-05-01T00:00:00Z",
+  "totalValue": 50000000,
+  "description": "Thử tạo thẳng Approved",
+  "status": "Approved"
+}
+
+### 14. [Demo Bước 2] Tạo Contract Draft còn thiếu dữ liệu (201 Created - Status: Draft)
+POST {{HostAddress}}/api/contracts
+Content-Type: application/json
+
+{
+  "contractNo": "HD-2026-099",
+  "customerId": 3,
+  "totalValue": 0,
+  "description": ""
+}
+
+### 15. [Demo Bước 3] Gửi trình duyệt khi thiếu dữ liệu -> Thất bại CTR-02 (422, giữ nguyên Draft)
+POST {{HostAddress}}/api/contracts/2/submit
+Accept: application/json
+
+### 16. [Demo Bước 3b] Thử chuyển Draft thẳng sang Approved khi cập nhật -> Thất bại CTR-03 (422)
+PUT {{HostAddress}}/api/contracts/2
+Content-Type: application/json
+
+{
+  "contractNo": "HD-2026-099",
+  "customerId": 3,
+  "startDate": "2026-04-01T00:00:00Z",
+  "endDate": "2027-04-01T00:00:00Z",
+  "totalValue": 200000000,
+  "description": "Hợp đồng dịch vụ vận chuyển và lưu kho toàn diện năm 2026",
+  "status": "Approved"
+}
+
+### 17. [Demo Bước 4] Bổ sung dữ liệu đầy đủ ở trạng thái Draft (200 OK)
+PUT {{HostAddress}}/api/contracts/2
+Content-Type: application/json
+
+{
+  "contractNo": "HD-2026-099",
+  "customerId": 3,
+  "startDate": "2026-04-01T00:00:00Z",
+  "endDate": "2027-04-01T00:00:00Z",
+  "totalValue": 200000000,
+  "description": "Hợp đồng dịch vụ vận chuyển và lưu kho toàn diện năm 2026"
+}
+
+### 18. [Demo Bước 5] Gửi trình duyệt lại khi đã đủ điều kiện -> Thành công (200 OK - PendingApproval)
+POST {{HostAddress}}/api/contracts/2/submit
+Accept: application/json
+
+### 19. Kiểm tra gửi lặp lần 2 -> Bị từ chối 409 Conflict, không tạo xử lý trùng
+POST {{HostAddress}}/api/contracts/2/submit
+Accept: application/json
+
+### 20. Kiểm tra CTR-01: Thử sửa Contract khi đã ở PendingApproval -> Bị từ chối (422)
+PUT {{HostAddress}}/api/contracts/2
+Content-Type: application/json
+
+{
+  "contractNo": "HD-2026-099",
+  "customerId": 3,
+  "startDate": "2026-04-01T00:00:00Z",
+  "endDate": "2027-04-01T00:00:00Z",
+  "totalValue": 250000000,
+  "description": "Thử sửa sau khi đã trình duyệt"
+}
+
+### 21. [Demo Bước 6] Xem lại trạng thái hợp đồng sau khi submit
+GET {{HostAddress}}/api/contracts/2
 Accept: application/json

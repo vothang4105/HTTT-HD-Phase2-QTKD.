@@ -56,7 +56,10 @@ public static class MappingExtensions
             Name = priceList.Name,
             EffectiveDate = priceList.EffectiveDate,
             Status = priceList.Status,
-            PriceItems = priceList.PriceItems.Select(pi => pi.ToResponse()).ToList()
+            PriceItems = priceList.PriceItems
+                .OrderBy(pi => pi.Id)
+                .Select(pi => pi.ToResponse())
+                .ToList()
         };
     }
 }

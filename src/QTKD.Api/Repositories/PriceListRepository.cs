@@ -29,4 +29,35 @@ public class PriceListRepository : IPriceListRepository
             .Include(p => p.PriceItems)
             .FirstOrDefaultAsync(p => p.Id == id);
     }
+
+    public async Task<PriceList> AddAsync(PriceList priceList)
+    {
+        _context.PriceLists.Add(priceList);
+        await _context.SaveChangesAsync();
+        return priceList;
+    }
+
+    public async Task<List<PriceItem>> GetItemsByPriceListIdAsync(int priceListId)
+    {
+        return await _context.PriceItems
+            .AsNoTracking()
+            .Where(pi => pi.PriceListId == priceListId)
+            .OrderBy(pi => pi.Id)
+            .ToListAsync();
+    }
+
+    public async Task<bool> ExistsServiceCodeAsync(int priceListId, string serviceCode)
+    {
+        var normalized = serviceCode.ToLower();
+        return await _context.PriceItems
+            .AsNoTracking()
+            .AnyAsync(pi => pi.PriceListId == priceListId && pi.ServiceCode.ToLower() == normalized);
+    }
+
+    public async Task<PriceItem> AddItemAsync(PriceItem priceItem)
+    {
+        _context.PriceItems.Add(priceItem);
+        await _context.SaveChangesAsync();
+        return priceItem;
+    }
 }
