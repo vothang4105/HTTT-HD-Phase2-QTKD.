@@ -1,0 +1,1148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="082fa3dc-d90f-49aa-8a54-eb5e98df0ddd" name="THANG@LAPTOP-K7S10TG6 2026-12-10 00:01:18" runUser="LAPTOP-K7S10TG6\THANG" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-10T00:01:18.8582185+07:00" queuing="2026-12-10T00:01:18.8582194+07:00" start="2026-12-10T00:01:17.1583071+07:00" finish="2026-12-10T00:01:24.0739332+07:00" />
+  <TestSettings name="default" id="1fa30d3c-52b8-440b-a555-e983aa4e38e4">
+    <Deployment runDeploymentRoot="THANG_LAPTOP-K7S10TG6_2026-12-10_00_01_18" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="fd50fe7e-5db3-4e62-86ac-3fdd2881372e" testId="cb04d45d-b0c5-da4d-81e2-704cbe74398d" testName="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenStatusIsInvalid_ShouldThrowBadRequestException" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0032121" startTime="2026-12-10T00:01:18.8168451+07:00" endTime="2026-12-10T00:01:18.8194785+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fd50fe7e-5db3-4e62-86ac-3fdd2881372e" />
+    <UnitTestResult executionId="ca9e5839-57a9-40f6-8104-cd33723ae3b4" testId="f45ddff3-fe02-5159-1c33-f07823dd6ad2" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR03_UpdateAsync_WhenTryingToJumpFromDraftToApproved_ShouldThrowAndKeepDraft" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0014045" startTime="2026-12-10T00:01:18.8254571+07:00" endTime="2026-12-10T00:01:18.8254987+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ca9e5839-57a9-40f6-8104-cd33723ae3b4" />
+    <UnitTestResult executionId="6859a03b-50f5-4e04-85a3-c84714f1f40a" testId="1cfe5d4a-7258-8f6c-905a-79865947a6d6" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CreateAsync_WhenContractNoDuplicated_ShouldThrowConflictException" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0018367" startTime="2026-12-10T00:01:18.8174075+07:00" endTime="2026-12-10T00:01:18.8195343+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6859a03b-50f5-4e04-85a3-c84714f1f40a" />
+    <UnitTestResult executionId="e233b7df-333f-4f3e-95c1-7dd77256d017" testId="6d712850-e74c-1d32-ddf5-5c9caa8aefce" testName="QTKD.Tests.IntegrationTests.PricingApiIntegrationTests.CreatePriceList_AndAddValidItems_ShouldPersistAndReturnLinkedItems" computerName="LAPTOP-K7S10TG6" duration="00:00:01.7774166" startTime="2026-12-10T00:01:20.9994780+07:00" endTime="2026-12-10T00:01:22.7840630+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e233b7df-333f-4f3e-95c1-7dd77256d017" />
+    <UnitTestResult executionId="2ef9542c-2d06-4250-8f63-0a86038a321a" testId="efd3612a-d05c-5c0f-9d3c-35c3ad204117" testName="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException(invalidEmail: &quot;user@.com&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0014157" startTime="2026-12-10T00:01:18.8111932+07:00" endTime="2026-12-10T00:01:18.8113955+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2ef9542c-2d06-4250-8f63-0a86038a321a" />
+    <UnitTestResult executionId="18f16981-a4a4-4d1d-b662-620b5a88df22" testId="a9c8c105-ffd9-c11f-90e3-b429ccaa312b" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.TC08_SubmitAsync_WhenAlreadySubmittedOrApproved_ShouldThrowConflictExceptionAndNotSave(status: &quot;Approved&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0021219" startTime="2026-12-10T00:01:18.8225424+07:00" endTime="2026-12-10T00:01:18.8225807+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="18f16981-a4a4-4d1d-b662-620b5a88df22" />
+    <UnitTestResult executionId="d3b7e955-807b-4f2d-bc3f-c79106a1cb06" testId="096b7a3e-afe4-b6d2-586a-80a8309f5bb2" testName="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC01_CreateCustomer_WhenValid_ShouldReturn201AndPersistInDatabase" computerName="LAPTOP-K7S10TG6" duration="00:00:00.1292486" startTime="2026-12-10T00:01:22.9768427+07:00" endTime="2026-12-10T00:01:23.1070954+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d3b7e955-807b-4f2d-bc3f-c79106a1cb06" />
+    <UnitTestResult executionId="0920ede6-eeb4-439e-986b-ac2254dd18fd" testId="4864c484-cfc0-319a-5efe-9c0ba7a565c5" testName="QTKD.Tests.UnitTests.CustomerServiceUnitTests.UpdateAsync_WhenCustomerNotFound_ShouldThrowNotFoundException" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0040110" startTime="2026-12-10T00:01:18.7588887+07:00" endTime="2026-12-10T00:01:18.7591859+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0920ede6-eeb4-439e-986b-ac2254dd18fd" />
+    <UnitTestResult executionId="fdcc4664-e0c0-4ba4-981d-2ad1794f2ca2" testId="ce50c917-672e-647c-f3fa-5e8d0c32ac61" testName="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenPhoneHasFewerThan8Digits_ShouldThrowBadRequestException" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0014911" startTime="2026-12-10T00:01:18.8154005+07:00" endTime="2026-12-10T00:01:18.8160658+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fdcc4664-e0c0-4ba4-981d-2ad1794f2ca2" />
+    <UnitTestResult executionId="e83368ea-60a1-494d-93ef-c7f2a96ca060" testId="d1aad9b7-b111-da79-773b-7ee81f7dab2f" testName="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC02_CreateCustomer_WhenNamePropertyOmittedFromJson_ShouldReturn400WithVietnameseProblemDetails" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0225401" startTime="2026-12-10T00:01:23.7287566+07:00" endTime="2026-12-10T00:01:23.7525129+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e83368ea-60a1-494d-93ef-c7f2a96ca060" />
+    <UnitTestResult executionId="86c87e5d-7f89-47a9-8406-71dc267ac226" testId="17d787cf-4c5f-dc5d-7cfc-60339647a848" testName="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenValid_ShouldNormalizeAndReturnActiveCustomer" computerName="LAPTOP-K7S10TG6" duration="00:00:00.1465214" startTime="2026-12-10T00:01:18.5824042+07:00" endTime="2026-12-10T00:01:18.7445273+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="86c87e5d-7f89-47a9-8406-71dc267ac226" />
+    <UnitTestResult executionId="dff9bcb0-bdce-412e-b195-f38a9b92716e" testId="d86beaaf-c838-b597-156f-d9d4b9744b1c" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR02_SubmitAsync_WhenAllConditionsValid_ShouldTransitionToPendingApproval(initialStatus: &quot;Draft&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0003868" startTime="2026-12-10T00:01:18.8241820+07:00" endTime="2026-12-10T00:01:18.8243214+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dff9bcb0-bdce-412e-b195-f38a9b92716e" />
+    <UnitTestResult executionId="530abdbe-9dc0-4d82-ae7b-ebc47d980541" testId="8bd68b4b-b5a8-efaf-c858-5eeffe621b43" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR02_SubmitAsync_WhenEndDateIsNotAfterStartDate_ShouldThrowAndKeepDraft" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0020163" startTime="2026-12-10T00:01:18.8215865+07:00" endTime="2026-12-10T00:01:18.8224059+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="530abdbe-9dc0-4d82-ae7b-ebc47d980541" />
+    <UnitTestResult executionId="bff0246b-862e-42e0-bce6-e83e0982ab35" testId="f85366d0-cb9e-bbb5-c4f1-b098c45bf2eb" testName="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC03_UpdateContract_WhenDraftAndValid_ShouldReturn200AndUpdateDatabase" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0519596" startTime="2026-12-10T00:01:23.8216008+07:00" endTime="2026-12-10T00:01:23.8744854+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bff0246b-862e-42e0-bce6-e83e0982ab35" />
+    <UnitTestResult executionId="94cd1361-923a-4091-a1f9-87feeb76da7f" testId="9d2bc99d-763c-f7ac-3727-e79f839b9884" testName="QTKD.Tests.UnitTests.PriceListServiceUnitTests.AddItemAsync_WhenPriceListIsInactive_ShouldThrowBusinessRuleException" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0019984" startTime="2026-12-10T00:01:18.7612703+07:00" endTime="2026-12-10T00:01:18.7614189+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="94cd1361-923a-4091-a1f9-87feeb76da7f" />
+    <UnitTestResult executionId="740fcf5f-de10-4a39-8606-3142e0b76bee" testId="ccd7da94-a77a-85e3-a392-932eccc19af2" testName="QTKD.Tests.UnitTests.PriceListServiceUnitTests.AddItemAsync_WhenServiceCodeAlreadyExists_ShouldThrowConflictException" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0073069" startTime="2026-12-10T00:01:18.7588346+07:00" endTime="2026-12-10T00:01:18.7608475+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="740fcf5f-de10-4a39-8606-3142e0b76bee" />
+    <UnitTestResult executionId="f0f037af-4440-48b4-8c6d-f98db69d694d" testId="68b11304-2f00-bce7-6e7b-58c23b4c735e" testName="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException(invalidEmail: &quot;not-an-email&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0019109" startTime="2026-12-10T00:01:18.8110507+07:00" endTime="2026-12-10T00:01:18.8110955+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f0f037af-4440-48b4-8c6d-f98db69d694d" />
+    <UnitTestResult executionId="450c7497-1daa-4208-a1a3-3db4d76afdd2" testId="856b6c17-051c-1b63-cbeb-de0f488dd95e" testName="QTKD.Tests.UnitTests.PriceListServiceUnitTests.CreateAsync_WhenValid_ShouldReturnCreatedPriceList" computerName="LAPTOP-K7S10TG6" duration="00:00:00.1483802" startTime="2026-12-10T00:01:18.5791418+07:00" endTime="2026-12-10T00:01:18.7384339+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="450c7497-1daa-4208-a1a3-3db4d76afdd2" />
+    <UnitTestResult executionId="c6a0239f-fca7-4e1c-99bb-c226a349aa11" testId="0d9b8d93-fd3d-9269-2a4b-5fe250b4f745" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR02_SubmitAsync_WhenMissingDatesDescriptionAndTotalValue_ShouldThrowAndKeepDraft" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0011880" startTime="2026-12-10T00:01:18.8255787+07:00" endTime="2026-12-10T00:01:18.8256137+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c6a0239f-fca7-4e1c-99bb-c226a349aa11" />
+    <UnitTestResult executionId="36bb4ab4-a13f-42ff-bfdc-a3e1aff1ba12" testId="cd092a26-c25d-ac18-3ac9-249dd06df265" testName="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenNameIsMissing_ShouldThrowBadRequestException(invalidName: &quot;   &quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0015453" startTime="2026-12-10T00:01:18.8149163+07:00" endTime="2026-12-10T00:01:18.8149461+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="36bb4ab4-a13f-42ff-bfdc-a3e1aff1ba12" />
+    <UnitTestResult executionId="4c96ac7f-5fe4-4a5d-9542-5c805954d93e" testId="5915b99a-9dfe-8280-3e87-72b1ca5b523b" testName="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenNameIsMissing_ShouldThrowBadRequestException(invalidName: &quot;&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0025615" startTime="2026-12-10T00:01:18.8147393+07:00" endTime="2026-12-10T00:01:18.8147998+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4c96ac7f-5fe4-4a5d-9542-5c805954d93e" />
+    <UnitTestResult executionId="00b6edc1-02b9-4cca-93f9-12c2aacb2db2" testId="b0198747-872a-c9cc-29b4-cf0604b7152d" testName="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC08_SubmitContract_Twice_ShouldReturn409OnSecondCallAndNotDuplicateState" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0677568" startTime="2026-12-10T00:01:23.7529298+07:00" endTime="2026-12-10T00:01:23.8211972+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="00b6edc1-02b9-4cca-93f9-12c2aacb2db2" />
+    <UnitTestResult executionId="bd05f44d-c327-471b-a8d5-d75c5b4a0fc8" testId="8338d23d-d862-698e-bd31-05ec4d9fba73" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR01_UpdateAsync_WhenStatusIsEditable_ShouldSucceedAndSaveChanges(currentStatus: &quot;RevisionRequested&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0015609" startTime="2026-12-10T00:01:18.8169353+07:00" endTime="2026-12-10T00:01:18.8170760+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bd05f44d-c327-471b-a8d5-d75c5b4a0fc8" />
+    <UnitTestResult executionId="9eb2fa59-0ad4-4641-9dc0-589560cc2c9f" testId="558feb11-b3e2-27f8-1d03-bbfdd722c157" testName="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.EndToEnd_Week06DemoFlow_ShouldExecuteCompletelyAndPersistConsistentState" computerName="LAPTOP-K7S10TG6" duration="00:00:00.3059238" startTime="2026-12-10T00:01:23.1075577+07:00" endTime="2026-12-10T00:01:23.4141254+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9eb2fa59-0ad4-4641-9dc0-589560cc2c9f" />
+    <UnitTestResult executionId="a39f8849-141c-4a83-ae87-d1de5134ce9f" testId="bbc61430-c02a-bc34-fa26-84e301ad7e7a" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR02_SubmitAsync_WhenAllConditionsValid_ShouldTransitionToPendingApproval(initialStatus: &quot;RevisionRequested&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0014450" startTime="2026-12-10T00:01:18.8227560+07:00" endTime="2026-12-10T00:01:18.8227805+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a39f8849-141c-4a83-ae87-d1de5134ce9f" />
+    <UnitTestResult executionId="75d9f82a-5cb7-453e-a556-ceb0b02b2dd1" testId="d3087e2a-7e80-c973-af04-d50cce310bfd" testName="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC06_SubmitContract_WhenValid_ShouldReturn200AndTransitionToPendingApproval" computerName="LAPTOP-K7S10TG6" duration="00:00:00.1201135" startTime="2026-12-10T00:01:23.4763852+07:00" endTime="2026-12-10T00:01:23.5968950+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="75d9f82a-5cb7-453e-a556-ceb0b02b2dd1" />
+    <UnitTestResult executionId="f3400460-6204-4777-873a-de42514a1d7c" testId="473fe57a-42dd-7344-8d8c-51c261abc6a4" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR01_UpdateAsync_WhenStatusIsNotEditable_ShouldThrowBusinessRuleExceptionAndNotSave(currentStatus: &quot;Approved&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0015307" startTime="2026-12-10T00:01:18.8196124+07:00" endTime="2026-12-10T00:01:18.8213559+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f3400460-6204-4777-873a-de42514a1d7c" />
+    <UnitTestResult executionId="2245e3c2-a101-4eb7-b3d0-e89b8e4f2519" testId="0bbddfc8-9dab-2b01-1bea-c9a31ecce0c0" testName="QTKD.Tests.UnitTests.PriceListServiceUnitTests.AddItemAsync_WhenUnitPriceIsNotPositive_ShouldThrowBusinessRuleException(invalidPrice: 0)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0030894" startTime="2026-12-10T00:01:18.8158807+07:00" endTime="2026-12-10T00:01:18.8175224+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2245e3c2-a101-4eb7-b3d0-e89b8e4f2519" />
+    <UnitTestResult executionId="d9389d7c-7f2f-477b-8d4d-8f12dbcafaf0" testId="2ce78543-9823-9f32-d72e-8c6dc2935a5c" testName="QTKD.Tests.IntegrationTests.PricingApiIntegrationTests.AddPriceItem_WhenServiceCodeDuplicatesExisting_ShouldReturn409AndNotPersist" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0267307" startTime="2026-12-10T00:01:22.9472220+07:00" endTime="2026-12-10T00:01:22.9744458+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d9389d7c-7f2f-477b-8d4d-8f12dbcafaf0" />
+    <UnitTestResult executionId="3959e84b-f252-4ea0-90d3-bb83abd3e6a6" testId="562c9763-729e-33f4-73c2-27a70cbc3a78" testName="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC02_CreateCustomer_WhenMissingRequiredName_ShouldReturn400WithProblemDetailsAndNotPersist" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0168923" startTime="2026-12-10T00:01:23.8750313+07:00" endTime="2026-12-10T00:01:23.8924386+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3959e84b-f252-4ea0-90d3-bb83abd3e6a6" />
+    <UnitTestResult executionId="75e76fa4-f8ad-406b-9da5-a55158b44e68" testId="d7ee5e85-f789-26b1-a08f-9d3de6201364" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR01_UpdateAsync_WhenRequestedStatusMatchesCurrentIgnoringCase_ShouldSucceed" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0013185" startTime="2026-12-10T00:01:18.8247297+07:00" endTime="2026-12-10T00:01:18.8247746+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="75e76fa4-f8ad-406b-9da5-a55158b44e68" />
+    <UnitTestResult executionId="9e31e0ef-d8da-4709-b3ce-b44ebf188657" testId="585a9724-7021-d8a5-0cef-02c7d4281dfe" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR01_UpdateAsync_WhenStatusIsNotEditable_ShouldThrowBusinessRuleExceptionAndNotSave(currentStatus: &quot;PendingApproval&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0005069" startTime="2026-12-10T00:01:18.8214822+07:00" endTime="2026-12-10T00:01:18.8215127+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9e31e0ef-d8da-4709-b3ce-b44ebf188657" />
+    <UnitTestResult executionId="637a602f-cb64-473b-b5e1-dd658ce44272" testId="fa349756-e8b1-67f3-7d3f-1b8c5d861392" testName="QTKD.Tests.UnitTests.PriceListServiceUnitTests.AddItemAsync_WhenUnitPriceIsNotPositive_ShouldThrowBusinessRuleException(invalidPrice: -50000)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0008011" startTime="2026-12-10T00:01:18.8192906+07:00" endTime="2026-12-10T00:01:18.8193472+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="637a602f-cb64-473b-b5e1-dd658ce44272" />
+    <UnitTestResult executionId="ebd0745b-8e3c-48b7-9398-30a36e33d671" testId="c4edc0ce-46fc-15c8-7c5a-067c8a5bcc4b" testName="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC04_UpdateContract_WhenPendingApproval_ShouldReturn422AndPreserveDatabaseData" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0610323" startTime="2026-12-10T00:01:23.4145510+07:00" endTime="2026-12-10T00:01:23.4759276+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ebd0745b-8e3c-48b7-9398-30a36e33d671" />
+    <UnitTestResult executionId="13de28e4-6a78-4c3a-84e2-c937eb4a969e" testId="60efe99d-54a7-587b-b75d-71cb92180ff7" testName="QTKD.Tests.UnitTests.PriceListServiceUnitTests.GetItemsByPriceListIdAsync_ShouldReturnItemsOrderedById" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0081935" startTime="2026-12-10T00:01:18.8096941+07:00" endTime="2026-12-10T00:01:18.8112294+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="13de28e4-6a78-4c3a-84e2-c937eb4a969e" />
+    <UnitTestResult executionId="3252fa8e-3aa6-4e99-9075-44c7389b8a58" testId="c09538ac-1f3e-9a7b-bd5b-8d708f551cf4" testName="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException(invalidEmail: &quot;user@domain..vn&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0003594" startTime="2026-12-10T00:01:18.8115878+07:00" endTime="2026-12-10T00:01:18.8116267+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3252fa8e-3aa6-4e99-9075-44c7389b8a58" />
+    <UnitTestResult executionId="c622c852-a652-4893-9510-eff0d0522e6b" testId="c2db0885-9644-c17d-c2f7-e2d2b4c74303" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR03_CreateAsync_WhenRequestedStatusIsApproved_ShouldThrowBusinessRuleException" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0013801" startTime="2026-12-10T00:01:18.8249368+07:00" endTime="2026-12-10T00:01:18.8249919+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c622c852-a652-4893-9510-eff0d0522e6b" />
+    <UnitTestResult executionId="3161155f-498c-4d7a-b6f9-260aae15bf6a" testId="96ae1058-d30a-6298-ecea-f27bedeffd07" testName="QTKD.Tests.UnitTests.PriceListServiceUnitTests.CreateAsync_WhenEffectiveDateMissing_ShouldThrowBadRequestException" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0027714" startTime="2026-12-10T00:01:18.7615379+07:00" endTime="2026-12-10T00:01:18.7615685+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3161155f-498c-4d7a-b6f9-260aae15bf6a" />
+    <UnitTestResult executionId="c03d5f3b-ea78-48a1-b640-0dde48f8ac91" testId="dc85cf96-a915-8b1f-079f-1e73db0bae33" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR03_SubmitAsync_WhenValid_ShouldNotJumpToApproved" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0175601" startTime="2026-12-10T00:01:18.7587604+07:00" endTime="2026-12-10T00:01:18.8098210+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c03d5f3b-ea78-48a1-b640-0dde48f8ac91" />
+    <UnitTestResult executionId="92376e7e-f2da-45d8-88fc-4edffbba0d68" testId="b068cc66-2781-fc16-c26c-93440afed86c" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CreateAsync_WhenCustomerIsInactive_ShouldThrowBusinessRuleException" computerName="LAPTOP-K7S10TG6" duration="00:00:00.1504551" startTime="2026-12-10T00:01:18.5820951+07:00" endTime="2026-12-10T00:01:18.7441911+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="92376e7e-f2da-45d8-88fc-4edffbba0d68" />
+    <UnitTestResult executionId="a328c5bd-cb83-4462-b900-d4512f7ab93d" testId="2b1d1d46-8b97-0047-6516-522e72ee8692" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR01_UpdateAsync_WhenStatusIsEditable_ShouldSucceedAndSaveChanges(currentStatus: &quot;Draft&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0112647" startTime="2026-12-10T00:01:18.8108509+07:00" endTime="2026-12-10T00:01:18.8162686+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a328c5bd-cb83-4462-b900-d4512f7ab93d" />
+    <UnitTestResult executionId="a9399e61-e609-4c76-8112-16a6af64f6f5" testId="d5557b51-c4b9-90c9-3850-1d57f9745589" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR02_SubmitAsync_WhenCustomerIsInactive_ShouldThrowAndKeepDraft" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0013718" startTime="2026-12-10T00:01:18.8245343+07:00" endTime="2026-12-10T00:01:18.8245799+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a9399e61-e609-4c76-8112-16a6af64f6f5" />
+    <UnitTestResult executionId="f5b49783-485f-4e7c-89a2-b4bd42ed39b7" testId="19c43c15-debc-1b43-d3db-48d4b42e7c58" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.CreateAsync_WhenValidDraft_ShouldPersistWithDraftStatus" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0033044" startTime="2026-12-10T00:01:18.8259366+07:00" endTime="2026-12-10T00:01:18.8261190+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f5b49783-485f-4e7c-89a2-b4bd42ed39b7" />
+    <UnitTestResult executionId="ebbe2a72-1d9a-4588-abd3-453e4d60ce65" testId="5220305c-3ef7-60b3-2e97-5e3a998801da" testName="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC05_SubmitContract_WhenMissingCtr02Conditions_ShouldReturn422AndRemainDraft" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0465661" startTime="2026-12-10T00:01:23.6812812+07:00" endTime="2026-12-10T00:01:23.7283344+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ebbe2a72-1d9a-4588-abd3-453e4d60ce65" />
+    <UnitTestResult executionId="8b79ae7e-950f-4b9e-a9e2-c49ef786cfd7" testId="f596fe46-00d4-88b9-cc6d-8a24dfe0962f" testName="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException(invalidEmail: &quot;first.last@localhost&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0141155" startTime="2026-12-10T00:01:18.7606993+07:00" endTime="2026-12-10T00:01:18.8109136+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8b79ae7e-950f-4b9e-a9e2-c49ef786cfd7" />
+    <UnitTestResult executionId="e0caed36-204d-41ac-bbd2-b876c8d50484" testId="68851e45-d1fe-214f-90aa-e84eb8975c14" testName="QTKD.Tests.UnitTests.ContractServiceUnitTests.TC08_SubmitAsync_WhenAlreadySubmittedOrApproved_ShouldThrowConflictExceptionAndNotSave(status: &quot;PendingApproval&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0005088" startTime="2026-12-10T00:01:18.8226489+07:00" endTime="2026-12-10T00:01:18.8226762+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e0caed36-204d-41ac-bbd2-b876c8d50484" />
+    <UnitTestResult executionId="705acda9-4d3a-40f1-acc2-3f6284cceca0" testId="0d85c4fd-6368-84f3-dc91-73a206204652" testName="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException(invalidEmail: &quot;user@domain.&quot;)" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0006063" startTime="2026-12-10T00:01:18.8114815+07:00" endTime="2026-12-10T00:01:18.8115173+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="705acda9-4d3a-40f1-acc2-3f6284cceca0" />
+    <UnitTestResult executionId="5d9ba66e-6a3b-4f0d-ab3b-04be2c996b25" testId="e4b27d54-27d6-e791-f42f-fde165444581" testName="QTKD.Tests.UnitTests.PriceListServiceUnitTests.AddItemAsync_WhenValid_ShouldPersistAndReturnItem" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0064946" startTime="2026-12-10T00:01:18.8113522+07:00" endTime="2026-12-10T00:01:18.8155273+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5d9ba66e-6a3b-4f0d-ab3b-04be2c996b25" />
+    <UnitTestResult executionId="1d6cd719-d080-4838-a0f5-98bec31aba8b" testId="3afe893c-95af-1a48-6437-75639c37939a" testName="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC07_TransitionDraftDirectlyToApproved_ShouldReturn422AndKeepDatabaseUnchanged" computerName="LAPTOP-K7S10TG6" duration="00:00:00.0824938" startTime="2026-12-10T00:01:23.5974237+07:00" endTime="2026-12-10T00:01:23.6808416+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1d6cd719-d080-4838-a0f5-98bec31aba8b" />
+    <UnitTestResult executionId="e3f18341-7894-4f30-a334-35152789fcae" testId="f2558f2f-51d1-f525-6cc3-d01c142ea8a2" testName="QTKD.Tests.IntegrationTests.PricingApiIntegrationTests.AddPriceItem_WhenUnitPriceIsZero_ShouldReturn422AndNotPersist" computerName="LAPTOP-K7S10TG6" duration="00:00:00.1586354" startTime="2026-12-10T00:01:22.7872351+07:00" endTime="2026-12-10T00:01:22.9468163+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e3f18341-7894-4f30-a334-35152789fcae" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="QTKD.Tests.UnitTests.PriceListServiceUnitTests.AddItemAsync_WhenUnitPriceIsNotPositive_ShouldThrowBusinessRuleException(invalidPrice: 0)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="0bbddfc8-9dab-2b01-1bea-c9a31ecce0c0">
+      <Execution id="2245e3c2-a101-4eb7-b3d0-e89b8e4f2519" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.PriceListServiceUnitTests" name="AddItemAsync_WhenUnitPriceIsNotPositive_ShouldThrowBusinessRuleException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR02_SubmitAsync_WhenAllConditionsValid_ShouldTransitionToPendingApproval(initialStatus: &quot;Draft&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="d86beaaf-c838-b597-156f-d9d4b9744b1c">
+      <Execution id="dff9bcb0-bdce-412e-b195-f38a9b92716e" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR02_SubmitAsync_WhenAllConditionsValid_ShouldTransitionToPendingApproval" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR02_SubmitAsync_WhenMissingDatesDescriptionAndTotalValue_ShouldThrowAndKeepDraft" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="0d9b8d93-fd3d-9269-2a4b-5fe250b4f745">
+      <Execution id="c6a0239f-fca7-4e1c-99bb-c226a349aa11" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR02_SubmitAsync_WhenMissingDatesDescriptionAndTotalValue_ShouldThrowAndKeepDraft" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR02_SubmitAsync_WhenEndDateIsNotAfterStartDate_ShouldThrowAndKeepDraft" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="8bd68b4b-b5a8-efaf-c858-5eeffe621b43">
+      <Execution id="530abdbe-9dc0-4d82-ae7b-ebc47d980541" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR02_SubmitAsync_WhenEndDateIsNotAfterStartDate_ShouldThrowAndKeepDraft" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC01_CreateCustomer_WhenValid_ShouldReturn201AndPersistInDatabase" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="096b7a3e-afe4-b6d2-586a-80a8309f5bb2">
+      <Execution id="d3b7e955-807b-4f2d-bc3f-c79106a1cb06" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests" name="TC01_CreateCustomer_WhenValid_ShouldReturn201AndPersistInDatabase" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.CustomerServiceUnitTests.UpdateAsync_WhenCustomerNotFound_ShouldThrowNotFoundException" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="4864c484-cfc0-319a-5efe-9c0ba7a565c5">
+      <Execution id="0920ede6-eeb4-439e-986b-ac2254dd18fd" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.CustomerServiceUnitTests" name="UpdateAsync_WhenCustomerNotFound_ShouldThrowNotFoundException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC04_UpdateContract_WhenPendingApproval_ShouldReturn422AndPreserveDatabaseData" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="c4edc0ce-46fc-15c8-7c5a-067c8a5bcc4b">
+      <Execution id="ebd0745b-8e3c-48b7-9398-30a36e33d671" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests" name="TC04_UpdateContract_WhenPendingApproval_ShouldReturn422AndPreserveDatabaseData" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException(invalidEmail: &quot;first.last@localhost&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="f596fe46-00d4-88b9-cc6d-8a24dfe0962f">
+      <Execution id="8b79ae7e-950f-4b9e-a9e2-c49ef786cfd7" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.CustomerServiceUnitTests" name="CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR02_SubmitAsync_WhenAllConditionsValid_ShouldTransitionToPendingApproval(initialStatus: &quot;RevisionRequested&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="bbc61430-c02a-bc34-fa26-84e301ad7e7a">
+      <Execution id="a39f8849-141c-4a83-ae87-d1de5134ce9f" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR02_SubmitAsync_WhenAllConditionsValid_ShouldTransitionToPendingApproval" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.PricingApiIntegrationTests.CreatePriceList_AndAddValidItems_ShouldPersistAndReturnLinkedItems" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="6d712850-e74c-1d32-ddf5-5c9caa8aefce">
+      <Execution id="e233b7df-333f-4f3e-95c1-7dd77256d017" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.PricingApiIntegrationTests" name="CreatePriceList_AndAddValidItems_ShouldPersistAndReturnLinkedItems" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenStatusIsInvalid_ShouldThrowBadRequestException" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="cb04d45d-b0c5-da4d-81e2-704cbe74398d">
+      <Execution id="fd50fe7e-5db3-4e62-86ac-3fdd2881372e" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.CustomerServiceUnitTests" name="CreateAsync_WhenStatusIsInvalid_ShouldThrowBadRequestException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC07_TransitionDraftDirectlyToApproved_ShouldReturn422AndKeepDatabaseUnchanged" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="3afe893c-95af-1a48-6437-75639c37939a">
+      <Execution id="1d6cd719-d080-4838-a0f5-98bec31aba8b" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests" name="TC07_TransitionDraftDirectlyToApproved_ShouldReturn422AndKeepDatabaseUnchanged" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenValid_ShouldNormalizeAndReturnActiveCustomer" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="17d787cf-4c5f-dc5d-7cfc-60339647a848">
+      <Execution id="86c87e5d-7f89-47a9-8406-71dc267ac226" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.CustomerServiceUnitTests" name="CreateAsync_WhenValid_ShouldNormalizeAndReturnActiveCustomer" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC02_CreateCustomer_WhenMissingRequiredName_ShouldReturn400WithProblemDetailsAndNotPersist" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="562c9763-729e-33f4-73c2-27a70cbc3a78">
+      <Execution id="3959e84b-f252-4ea0-90d3-bb83abd3e6a6" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests" name="TC02_CreateCustomer_WhenMissingRequiredName_ShouldReturn400WithProblemDetailsAndNotPersist" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CreateAsync_WhenCustomerIsInactive_ShouldThrowBusinessRuleException" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="b068cc66-2781-fc16-c26c-93440afed86c">
+      <Execution id="92376e7e-f2da-45d8-88fc-4edffbba0d68" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CreateAsync_WhenCustomerIsInactive_ShouldThrowBusinessRuleException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR02_SubmitAsync_WhenCustomerIsInactive_ShouldThrowAndKeepDraft" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="d5557b51-c4b9-90c9-3850-1d57f9745589">
+      <Execution id="a9399e61-e609-4c76-8112-16a6af64f6f5" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR02_SubmitAsync_WhenCustomerIsInactive_ShouldThrowAndKeepDraft" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.PriceListServiceUnitTests.GetItemsByPriceListIdAsync_ShouldReturnItemsOrderedById" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="60efe99d-54a7-587b-b75d-71cb92180ff7">
+      <Execution id="13de28e4-6a78-4c3a-84e2-c937eb4a969e" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.PriceListServiceUnitTests" name="GetItemsByPriceListIdAsync_ShouldReturnItemsOrderedById" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR03_SubmitAsync_WhenValid_ShouldNotJumpToApproved" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="dc85cf96-a915-8b1f-079f-1e73db0bae33">
+      <Execution id="c03d5f3b-ea78-48a1-b640-0dde48f8ac91" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR03_SubmitAsync_WhenValid_ShouldNotJumpToApproved" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.EndToEnd_Week06DemoFlow_ShouldExecuteCompletelyAndPersistConsistentState" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="558feb11-b3e2-27f8-1d03-bbfdd722c157">
+      <Execution id="9eb2fa59-0ad4-4641-9dc0-589560cc2c9f" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests" name="EndToEnd_Week06DemoFlow_ShouldExecuteCompletelyAndPersistConsistentState" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException(invalidEmail: &quot;user@domain.&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="0d85c4fd-6368-84f3-dc91-73a206204652">
+      <Execution id="705acda9-4d3a-40f1-acc2-3f6284cceca0" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.CustomerServiceUnitTests" name="CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenNameIsMissing_ShouldThrowBadRequestException(invalidName: &quot;   &quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="cd092a26-c25d-ac18-3ac9-249dd06df265">
+      <Execution id="36bb4ab4-a13f-42ff-bfdc-a3e1aff1ba12" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.CustomerServiceUnitTests" name="CreateAsync_WhenNameIsMissing_ShouldThrowBadRequestException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.PriceListServiceUnitTests.AddItemAsync_WhenValid_ShouldPersistAndReturnItem" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="e4b27d54-27d6-e791-f42f-fde165444581">
+      <Execution id="5d9ba66e-6a3b-4f0d-ab3b-04be2c996b25" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.PriceListServiceUnitTests" name="AddItemAsync_WhenValid_ShouldPersistAndReturnItem" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR01_UpdateAsync_WhenStatusIsEditable_ShouldSucceedAndSaveChanges(currentStatus: &quot;RevisionRequested&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="8338d23d-d862-698e-bd31-05ec4d9fba73">
+      <Execution id="bd05f44d-c327-471b-a8d5-d75c5b4a0fc8" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR01_UpdateAsync_WhenStatusIsEditable_ShouldSucceedAndSaveChanges" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR01_UpdateAsync_WhenStatusIsNotEditable_ShouldThrowBusinessRuleExceptionAndNotSave(currentStatus: &quot;PendingApproval&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="585a9724-7021-d8a5-0cef-02c7d4281dfe">
+      <Execution id="9e31e0ef-d8da-4709-b3ce-b44ebf188657" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR01_UpdateAsync_WhenStatusIsNotEditable_ShouldThrowBusinessRuleExceptionAndNotSave" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.PriceListServiceUnitTests.CreateAsync_WhenEffectiveDateMissing_ShouldThrowBadRequestException" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="96ae1058-d30a-6298-ecea-f27bedeffd07">
+      <Execution id="3161155f-498c-4d7a-b6f9-260aae15bf6a" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.PriceListServiceUnitTests" name="CreateAsync_WhenEffectiveDateMissing_ShouldThrowBadRequestException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.PriceListServiceUnitTests.AddItemAsync_WhenPriceListIsInactive_ShouldThrowBusinessRuleException" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="9d2bc99d-763c-f7ac-3727-e79f839b9884">
+      <Execution id="94cd1361-923a-4091-a1f9-87feeb76da7f" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.PriceListServiceUnitTests" name="AddItemAsync_WhenPriceListIsInactive_ShouldThrowBusinessRuleException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenNameIsMissing_ShouldThrowBadRequestException(invalidName: &quot;&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="5915b99a-9dfe-8280-3e87-72b1ca5b523b">
+      <Execution id="4c96ac7f-5fe4-4a5d-9542-5c805954d93e" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.CustomerServiceUnitTests" name="CreateAsync_WhenNameIsMissing_ShouldThrowBadRequestException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException(invalidEmail: &quot;user@domain..vn&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="c09538ac-1f3e-9a7b-bd5b-8d708f551cf4">
+      <Execution id="3252fa8e-3aa6-4e99-9075-44c7389b8a58" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.CustomerServiceUnitTests" name="CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR01_UpdateAsync_WhenStatusIsNotEditable_ShouldThrowBusinessRuleExceptionAndNotSave(currentStatus: &quot;Approved&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="473fe57a-42dd-7344-8d8c-51c261abc6a4">
+      <Execution id="f3400460-6204-4777-873a-de42514a1d7c" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR01_UpdateAsync_WhenStatusIsNotEditable_ShouldThrowBusinessRuleExceptionAndNotSave" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CreateAsync_WhenValidDraft_ShouldPersistWithDraftStatus" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="19c43c15-debc-1b43-d3db-48d4b42e7c58">
+      <Execution id="f5b49783-485f-4e7c-89a2-b4bd42ed39b7" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CreateAsync_WhenValidDraft_ShouldPersistWithDraftStatus" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.PriceListServiceUnitTests.CreateAsync_WhenValid_ShouldReturnCreatedPriceList" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="856b6c17-051c-1b63-cbeb-de0f488dd95e">
+      <Execution id="450c7497-1daa-4208-a1a3-3db4d76afdd2" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.PriceListServiceUnitTests" name="CreateAsync_WhenValid_ShouldReturnCreatedPriceList" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC02_CreateCustomer_WhenNamePropertyOmittedFromJson_ShouldReturn400WithVietnameseProblemDetails" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="d1aad9b7-b111-da79-773b-7ee81f7dab2f">
+      <Execution id="e83368ea-60a1-494d-93ef-c7f2a96ca060" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests" name="TC02_CreateCustomer_WhenNamePropertyOmittedFromJson_ShouldReturn400WithVietnameseProblemDetails" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR01_UpdateAsync_WhenStatusIsEditable_ShouldSucceedAndSaveChanges(currentStatus: &quot;Draft&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="2b1d1d46-8b97-0047-6516-522e72ee8692">
+      <Execution id="a328c5bd-cb83-4462-b900-d4512f7ab93d" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR01_UpdateAsync_WhenStatusIsEditable_ShouldSucceedAndSaveChanges" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CreateAsync_WhenContractNoDuplicated_ShouldThrowConflictException" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="1cfe5d4a-7258-8f6c-905a-79865947a6d6">
+      <Execution id="6859a03b-50f5-4e04-85a3-c84714f1f40a" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CreateAsync_WhenContractNoDuplicated_ShouldThrowConflictException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenPhoneHasFewerThan8Digits_ShouldThrowBadRequestException" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="ce50c917-672e-647c-f3fa-5e8d0c32ac61">
+      <Execution id="fdcc4664-e0c0-4ba4-981d-2ad1794f2ca2" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.CustomerServiceUnitTests" name="CreateAsync_WhenPhoneHasFewerThan8Digits_ShouldThrowBadRequestException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException(invalidEmail: &quot;user@.com&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="efd3612a-d05c-5c0f-9d3c-35c3ad204117">
+      <Execution id="2ef9542c-2d06-4250-8f63-0a86038a321a" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.CustomerServiceUnitTests" name="CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR03_CreateAsync_WhenRequestedStatusIsApproved_ShouldThrowBusinessRuleException" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="c2db0885-9644-c17d-c2f7-e2d2b4c74303">
+      <Execution id="c622c852-a652-4893-9510-eff0d0522e6b" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR03_CreateAsync_WhenRequestedStatusIsApproved_ShouldThrowBusinessRuleException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC06_SubmitContract_WhenValid_ShouldReturn200AndTransitionToPendingApproval" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="d3087e2a-7e80-c973-af04-d50cce310bfd">
+      <Execution id="75d9f82a-5cb7-453e-a556-ceb0b02b2dd1" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests" name="TC06_SubmitContract_WhenValid_ShouldReturn200AndTransitionToPendingApproval" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.PriceListServiceUnitTests.AddItemAsync_WhenServiceCodeAlreadyExists_ShouldThrowConflictException" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="ccd7da94-a77a-85e3-a392-932eccc19af2">
+      <Execution id="740fcf5f-de10-4a39-8606-3142e0b76bee" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.PriceListServiceUnitTests" name="AddItemAsync_WhenServiceCodeAlreadyExists_ShouldThrowConflictException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.TC08_SubmitAsync_WhenAlreadySubmittedOrApproved_ShouldThrowConflictExceptionAndNotSave(status: &quot;Approved&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="a9c8c105-ffd9-c11f-90e3-b429ccaa312b">
+      <Execution id="18f16981-a4a4-4d1d-b662-620b5a88df22" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="TC08_SubmitAsync_WhenAlreadySubmittedOrApproved_ShouldThrowConflictExceptionAndNotSave" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR01_UpdateAsync_WhenRequestedStatusMatchesCurrentIgnoringCase_ShouldSucceed" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="d7ee5e85-f789-26b1-a08f-9d3de6201364">
+      <Execution id="75e76fa4-f8ad-406b-9da5-a55158b44e68" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR01_UpdateAsync_WhenRequestedStatusMatchesCurrentIgnoringCase_ShouldSucceed" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.TC08_SubmitAsync_WhenAlreadySubmittedOrApproved_ShouldThrowConflictExceptionAndNotSave(status: &quot;PendingApproval&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="68851e45-d1fe-214f-90aa-e84eb8975c14">
+      <Execution id="e0caed36-204d-41ac-bbd2-b876c8d50484" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="TC08_SubmitAsync_WhenAlreadySubmittedOrApproved_ShouldThrowConflictExceptionAndNotSave" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.PricingApiIntegrationTests.AddPriceItem_WhenServiceCodeDuplicatesExisting_ShouldReturn409AndNotPersist" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="2ce78543-9823-9f32-d72e-8c6dc2935a5c">
+      <Execution id="d9389d7c-7f2f-477b-8d4d-8f12dbcafaf0" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.PricingApiIntegrationTests" name="AddPriceItem_WhenServiceCodeDuplicatesExisting_ShouldReturn409AndNotPersist" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.PriceListServiceUnitTests.AddItemAsync_WhenUnitPriceIsNotPositive_ShouldThrowBusinessRuleException(invalidPrice: -50000)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="fa349756-e8b1-67f3-7d3f-1b8c5d861392">
+      <Execution id="637a602f-cb64-473b-b5e1-dd658ce44272" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.PriceListServiceUnitTests" name="AddItemAsync_WhenUnitPriceIsNotPositive_ShouldThrowBusinessRuleException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.CustomerServiceUnitTests.CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException(invalidEmail: &quot;not-an-email&quot;)" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="68b11304-2f00-bce7-6e7b-58c23b4c735e">
+      <Execution id="f0f037af-4440-48b4-8c6d-f98db69d694d" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.CustomerServiceUnitTests" name="CreateAsync_WhenEmailFormatIsInvalid_ShouldThrowBadRequestException" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC05_SubmitContract_WhenMissingCtr02Conditions_ShouldReturn422AndRemainDraft" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="5220305c-3ef7-60b3-2e97-5e3a998801da">
+      <Execution id="ebbe2a72-1d9a-4588-abd3-453e4d60ce65" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests" name="TC05_SubmitContract_WhenMissingCtr02Conditions_ShouldReturn422AndRemainDraft" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.UnitTests.ContractServiceUnitTests.CTR03_UpdateAsync_WhenTryingToJumpFromDraftToApproved_ShouldThrowAndKeepDraft" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="f45ddff3-fe02-5159-1c33-f07823dd6ad2">
+      <Execution id="ca9e5839-57a9-40f6-8104-cd33723ae3b4" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.UnitTests.ContractServiceUnitTests" name="CTR03_UpdateAsync_WhenTryingToJumpFromDraftToApproved_ShouldThrowAndKeepDraft" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.PricingApiIntegrationTests.AddPriceItem_WhenUnitPriceIsZero_ShouldReturn422AndNotPersist" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="f2558f2f-51d1-f525-6cc3-d01c142ea8a2">
+      <Execution id="e3f18341-7894-4f30-a334-35152789fcae" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.PricingApiIntegrationTests" name="AddPriceItem_WhenUnitPriceIsZero_ShouldReturn422AndNotPersist" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC03_UpdateContract_WhenDraftAndValid_ShouldReturn200AndUpdateDatabase" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="f85366d0-cb9e-bbb5-c4f1-b098c45bf2eb">
+      <Execution id="bff0246b-862e-42e0-bce6-e83e0982ab35" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests" name="TC03_UpdateContract_WhenDraftAndValid_ShouldReturn200AndUpdateDatabase" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests.TC08_SubmitContract_Twice_ShouldReturn409OnSecondCallAndNotDuplicateState" storage="d:\hcmus\năm 4\httt hđ\lab\phase 2\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="b0198747-872a-c9cc-29b4-cf0604b7152d">
+      <Execution id="00b6edc1-02b9-4cca-93f9-12c2aacb2db2" />
+      <TestMethod codeBase="D:\HCMUS\Năm 4\HTTT HĐ\Lab\Phase 2\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.IntegrationTests.CustomerContractWorkflowIntegrationTests" name="TC08_SubmitContract_Twice_ShouldReturn409OnSecondCallAndNotDuplicateState" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="cb04d45d-b0c5-da4d-81e2-704cbe74398d" executionId="fd50fe7e-5db3-4e62-86ac-3fdd2881372e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f45ddff3-fe02-5159-1c33-f07823dd6ad2" executionId="ca9e5839-57a9-40f6-8104-cd33723ae3b4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1cfe5d4a-7258-8f6c-905a-79865947a6d6" executionId="6859a03b-50f5-4e04-85a3-c84714f1f40a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6d712850-e74c-1d32-ddf5-5c9caa8aefce" executionId="e233b7df-333f-4f3e-95c1-7dd77256d017" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="efd3612a-d05c-5c0f-9d3c-35c3ad204117" executionId="2ef9542c-2d06-4250-8f63-0a86038a321a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a9c8c105-ffd9-c11f-90e3-b429ccaa312b" executionId="18f16981-a4a4-4d1d-b662-620b5a88df22" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="096b7a3e-afe4-b6d2-586a-80a8309f5bb2" executionId="d3b7e955-807b-4f2d-bc3f-c79106a1cb06" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4864c484-cfc0-319a-5efe-9c0ba7a565c5" executionId="0920ede6-eeb4-439e-986b-ac2254dd18fd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ce50c917-672e-647c-f3fa-5e8d0c32ac61" executionId="fdcc4664-e0c0-4ba4-981d-2ad1794f2ca2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d1aad9b7-b111-da79-773b-7ee81f7dab2f" executionId="e83368ea-60a1-494d-93ef-c7f2a96ca060" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="17d787cf-4c5f-dc5d-7cfc-60339647a848" executionId="86c87e5d-7f89-47a9-8406-71dc267ac226" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d86beaaf-c838-b597-156f-d9d4b9744b1c" executionId="dff9bcb0-bdce-412e-b195-f38a9b92716e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8bd68b4b-b5a8-efaf-c858-5eeffe621b43" executionId="530abdbe-9dc0-4d82-ae7b-ebc47d980541" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f85366d0-cb9e-bbb5-c4f1-b098c45bf2eb" executionId="bff0246b-862e-42e0-bce6-e83e0982ab35" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9d2bc99d-763c-f7ac-3727-e79f839b9884" executionId="94cd1361-923a-4091-a1f9-87feeb76da7f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ccd7da94-a77a-85e3-a392-932eccc19af2" executionId="740fcf5f-de10-4a39-8606-3142e0b76bee" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="68b11304-2f00-bce7-6e7b-58c23b4c735e" executionId="f0f037af-4440-48b4-8c6d-f98db69d694d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="856b6c17-051c-1b63-cbeb-de0f488dd95e" executionId="450c7497-1daa-4208-a1a3-3db4d76afdd2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0d9b8d93-fd3d-9269-2a4b-5fe250b4f745" executionId="c6a0239f-fca7-4e1c-99bb-c226a349aa11" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cd092a26-c25d-ac18-3ac9-249dd06df265" executionId="36bb4ab4-a13f-42ff-bfdc-a3e1aff1ba12" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5915b99a-9dfe-8280-3e87-72b1ca5b523b" executionId="4c96ac7f-5fe4-4a5d-9542-5c805954d93e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b0198747-872a-c9cc-29b4-cf0604b7152d" executionId="00b6edc1-02b9-4cca-93f9-12c2aacb2db2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8338d23d-d862-698e-bd31-05ec4d9fba73" executionId="bd05f44d-c327-471b-a8d5-d75c5b4a0fc8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="558feb11-b3e2-27f8-1d03-bbfdd722c157" executionId="9eb2fa59-0ad4-4641-9dc0-589560cc2c9f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bbc61430-c02a-bc34-fa26-84e301ad7e7a" executionId="a39f8849-141c-4a83-ae87-d1de5134ce9f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d3087e2a-7e80-c973-af04-d50cce310bfd" executionId="75d9f82a-5cb7-453e-a556-ceb0b02b2dd1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="473fe57a-42dd-7344-8d8c-51c261abc6a4" executionId="f3400460-6204-4777-873a-de42514a1d7c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0bbddfc8-9dab-2b01-1bea-c9a31ecce0c0" executionId="2245e3c2-a101-4eb7-b3d0-e89b8e4f2519" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2ce78543-9823-9f32-d72e-8c6dc2935a5c" executionId="d9389d7c-7f2f-477b-8d4d-8f12dbcafaf0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="562c9763-729e-33f4-73c2-27a70cbc3a78" executionId="3959e84b-f252-4ea0-90d3-bb83abd3e6a6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d7ee5e85-f789-26b1-a08f-9d3de6201364" executionId="75e76fa4-f8ad-406b-9da5-a55158b44e68" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="585a9724-7021-d8a5-0cef-02c7d4281dfe" executionId="9e31e0ef-d8da-4709-b3ce-b44ebf188657" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fa349756-e8b1-67f3-7d3f-1b8c5d861392" executionId="637a602f-cb64-473b-b5e1-dd658ce44272" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c4edc0ce-46fc-15c8-7c5a-067c8a5bcc4b" executionId="ebd0745b-8e3c-48b7-9398-30a36e33d671" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="60efe99d-54a7-587b-b75d-71cb92180ff7" executionId="13de28e4-6a78-4c3a-84e2-c937eb4a969e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c09538ac-1f3e-9a7b-bd5b-8d708f551cf4" executionId="3252fa8e-3aa6-4e99-9075-44c7389b8a58" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c2db0885-9644-c17d-c2f7-e2d2b4c74303" executionId="c622c852-a652-4893-9510-eff0d0522e6b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="96ae1058-d30a-6298-ecea-f27bedeffd07" executionId="3161155f-498c-4d7a-b6f9-260aae15bf6a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dc85cf96-a915-8b1f-079f-1e73db0bae33" executionId="c03d5f3b-ea78-48a1-b640-0dde48f8ac91" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b068cc66-2781-fc16-c26c-93440afed86c" executionId="92376e7e-f2da-45d8-88fc-4edffbba0d68" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2b1d1d46-8b97-0047-6516-522e72ee8692" executionId="a328c5bd-cb83-4462-b900-d4512f7ab93d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d5557b51-c4b9-90c9-3850-1d57f9745589" executionId="a9399e61-e609-4c76-8112-16a6af64f6f5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="19c43c15-debc-1b43-d3db-48d4b42e7c58" executionId="f5b49783-485f-4e7c-89a2-b4bd42ed39b7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5220305c-3ef7-60b3-2e97-5e3a998801da" executionId="ebbe2a72-1d9a-4588-abd3-453e4d60ce65" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f596fe46-00d4-88b9-cc6d-8a24dfe0962f" executionId="8b79ae7e-950f-4b9e-a9e2-c49ef786cfd7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="68851e45-d1fe-214f-90aa-e84eb8975c14" executionId="e0caed36-204d-41ac-bbd2-b876c8d50484" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0d85c4fd-6368-84f3-dc91-73a206204652" executionId="705acda9-4d3a-40f1-acc2-3f6284cceca0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e4b27d54-27d6-e791-f42f-fde165444581" executionId="5d9ba66e-6a3b-4f0d-ab3b-04be2c996b25" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3afe893c-95af-1a48-6437-75639c37939a" executionId="1d6cd719-d080-4838-a0f5-98bec31aba8b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f2558f2f-51d1-f525-6cc3-d01c142ea8a2" executionId="e3f18341-7894-4f30-a334-35152789fcae" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="50" executed="50" passed="50" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.13)&#xD;
+[xUnit.net 00:00:00.40]   Discovering: QTKD.Tests&#xD;
+[xUnit.net 00:00:00.51]   Discovered:  QTKD.Tests&#xD;
+[xUnit.net 00:00:00.57]   Starting:    QTKD.Tests&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (30ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (24ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      DROP DATABASE qtkddb_test WITH (FORCE);&#xD;
+fail: Microsoft.EntityFrameworkCore.Database.Connection[20004]&#xD;
+      An error occurred using the connection to database 'qtkddb_test' on server 'tcp://localhost:5432'.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (40ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE DATABASE qtkddb_test;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (&#xD;
+          "MigrationId" character varying(150) NOT NULL,&#xD;
+          "ProductVersion" character varying(32) NOT NULL,&#xD;
+          CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "MigrationId", "ProductVersion"&#xD;
+      FROM "__EFMigrationsHistory"&#xD;
+      ORDER BY "MigrationId";&#xD;
+info: Microsoft.EntityFrameworkCore.Migrations[20402]&#xD;
+      Applying migration '20261124161253_InitialCreate'.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Customers" (&#xD;
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,&#xD;
+          "Name" character varying(200) NOT NULL,&#xD;
+          "Status" character varying(50) NOT NULL DEFAULT 'Active',&#xD;
+          "Email" character varying(150),&#xD;
+          "Phone" character varying(50),&#xD;
+          "Address" character varying(300),&#xD;
+          "CreatedAt" timestamp with time zone NOT NULL DEFAULT (now()),&#xD;
+          CONSTRAINT "PK_Customers" PRIMARY KEY ("Id")&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "PriceLists" (&#xD;
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,&#xD;
+          "Name" character varying(200) NOT NULL,&#xD;
+          "EffectiveDate" timestamp with time zone NOT NULL,&#xD;
+          "Status" character varying(50) NOT NULL DEFAULT 'Active',&#xD;
+          "CreatedAt" timestamp with time zone NOT NULL DEFAULT (now()),&#xD;
+          CONSTRAINT "PK_PriceLists" PRIMARY KEY ("Id")&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Contracts" (&#xD;
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,&#xD;
+          "ContractNo" character varying(50) NOT NULL,&#xD;
+          "CustomerId" integer NOT NULL,&#xD;
+          "StartDate" timestamp with time zone,&#xD;
+          "EndDate" timestamp with time zone,&#xD;
+          "Status" character varying(50) NOT NULL DEFAULT 'Draft',&#xD;
+          "TotalValue" numeric(18,2) NOT NULL DEFAULT 0.0,&#xD;
+          "Description" character varying(500),&#xD;
+          "CreatedAt" timestamp with time zone NOT NULL DEFAULT (now()),&#xD;
+          CONSTRAINT "PK_Contracts" PRIMARY KEY ("Id"),&#xD;
+          CONSTRAINT "FK_Contracts_Customers_CustomerId" FOREIGN KEY ("CustomerId") REFERENCES "Customers" ("Id") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "PriceItems" (&#xD;
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,&#xD;
+          "PriceListId" integer NOT NULL,&#xD;
+          "ServiceCode" character varying(50) NOT NULL,&#xD;
+          "ServiceName" character varying(200) NOT NULL,&#xD;
+          "UnitPrice" numeric(18,2) NOT NULL,&#xD;
+          CONSTRAINT "PK_PriceItems" PRIMARY KEY ("Id"),&#xD;
+          CONSTRAINT "FK_PriceItems_PriceLists_PriceListId" FOREIGN KEY ("PriceListId") REFERENCES "PriceLists" ("Id") ON DELETE CASCADE&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Id", "Address", "CreatedAt", "Email", "Name", "Phone", "Status")&#xD;
+      VALUES (1, '123 L� L?i, Q.1, TP.HCM', TIMESTAMPTZ '2026-01-01T00:00:00Z', 'contact@minhphat.vn', 'C�ng ty TNHH Minh Ph�t', '0901234567', 'Active');&#xD;
+      INSERT INTO "Customers" ("Id", "Address", "CreatedAt", "Email", "Name", "Phone", "Status")&#xD;
+      VALUES (2, '456 Nguy?n Hu?, Q.1, TP.HCM', TIMESTAMPTZ '2026-01-01T00:00:00Z', 'info@toancau-logistics.vn', 'C�ng ty C? ph?n V?n t?i To�n C?u', '0987654321', 'Active');&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "PriceLists" ("Id", "CreatedAt", "EffectiveDate", "Name", "Status")&#xD;
+      VALUES (1, TIMESTAMPTZ '2026-01-01T00:00:00Z', TIMESTAMPTZ '2026-01-01T00:00:00Z', 'B?ng gi� d?ch v? Logistics ti�u chu?n 2026', 'Active');&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("Id", "ContractNo", "CreatedAt", "CustomerId", "Description", "EndDate", "StartDate", "Status", "TotalValue")&#xD;
+      VALUES (1, 'HD-2026-018', TIMESTAMPTZ '2026-01-15T00:00:00Z', 1, 'H?p d?ng d?ch v? logistics v� v?n t?i nam 2026', TIMESTAMPTZ '2027-03-01T00:00:00Z', TIMESTAMPTZ '2026-03-01T00:00:00Z', 'Draft', 150000000.0);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "PriceItems" ("Id", "PriceListId", "ServiceCode", "ServiceName", "UnitPrice")&#xD;
+      VALUES (1, 1, 'SRV-TRANS-01', 'V?n chuy?n h�ng h�a n?i th�nh xe t?i 2 t?n', 1200000.0);&#xD;
+      INSERT INTO "PriceItems" ("Id", "PriceListId", "ServiceCode", "ServiceName", "UnitPrice")&#xD;
+      VALUES (2, 1, 'SRV-WAREHOUSE-01', 'Luu kho ti�u chu?n theo m3/th�ng', 350000.0);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Contracts_ContractNo" ON "Contracts" ("ContractNo");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_Contracts_CustomerId" ON "Contracts" ("CustomerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_PriceItems_PriceListId_ServiceCode" ON "PriceItems" ("PriceListId", "ServiceCode");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT setval(&#xD;
+    pg_get_serial_sequence('"Customers"', 'Id'),&#xD;
+    GREATEST(&#xD;
+        (SELECT MAX("Id") FROM "Customers") + 1,&#xD;
+        nextval(pg_get_serial_sequence('"Customers"', 'Id'))),&#xD;
+    false);&#xD;
+      SELECT setval(&#xD;
+    pg_get_serial_sequence('"PriceLists"', 'Id'),&#xD;
+    GREATEST(&#xD;
+        (SELECT MAX("Id") FROM "PriceLists") + 1,&#xD;
+        nextval(pg_get_serial_sequence('"PriceLists"', 'Id'))),&#xD;
+    false);&#xD;
+      SELECT setval(&#xD;
+    pg_get_serial_sequence('"Contracts"', 'Id'),&#xD;
+    GREATEST(&#xD;
+        (SELECT MAX("Id") FROM "Contracts") + 1,&#xD;
+        nextval(pg_get_serial_sequence('"Contracts"', 'Id'))),&#xD;
+    false);&#xD;
+      SELECT setval(&#xD;
+    pg_get_serial_sequence('"PriceItems"', 'Id'),&#xD;
+    GREATEST(&#xD;
+        (SELECT MAX("Id") FROM "PriceItems") + 1,&#xD;
+        nextval(pg_get_serial_sequence('"PriceItems"', 'Id'))),&#xD;
+    false);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")&#xD;
+      VALUES ('20261124161253_InitialCreate', '10.0.14');&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (93ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = DateTime), @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "PriceLists" ("CreatedAt", "EffectiveDate", "Name", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT p1."Id", p1."CreatedAt", p1."EffectiveDate", p1."Name", p1."Status", p0."Id", p0."PriceListId", p0."ServiceCode", p0."ServiceName", p0."UnitPrice"&#xD;
+      FROM (&#xD;
+          SELECT p."Id", p."CreatedAt", p."EffectiveDate", p."Name", p."Status"&#xD;
+          FROM "PriceLists" AS p&#xD;
+          WHERE p."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS p1&#xD;
+      LEFT JOIN "PriceItems" AS p0 ON p1."Id" = p0."PriceListId"&#xD;
+      ORDER BY p1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@priceListId='?' (DbType = Int32), @normalized='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "PriceItems" AS p&#xD;
+          WHERE p."PriceListId" = @priceListId AND lower(p."ServiceCode") = @normalized)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (11ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?', @p3='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "PriceItems" ("PriceListId", "ServiceCode", "ServiceName", "UnitPrice")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT p1."Id", p1."CreatedAt", p1."EffectiveDate", p1."Name", p1."Status", p0."Id", p0."PriceListId", p0."ServiceCode", p0."ServiceName", p0."UnitPrice"&#xD;
+      FROM (&#xD;
+          SELECT p."Id", p."CreatedAt", p."EffectiveDate", p."Name", p."Status"&#xD;
+          FROM "PriceLists" AS p&#xD;
+          WHERE p."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS p1&#xD;
+      LEFT JOIN "PriceItems" AS p0 ON p1."Id" = p0."PriceListId"&#xD;
+      ORDER BY p1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@createdItem_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT p."Id", p."PriceListId", p."ServiceCode", p."ServiceName", p."UnitPrice"&#xD;
+      FROM "PriceItems" AS p&#xD;
+      WHERE p."Id" = @createdItem_Id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM "PriceItems" AS p&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT p1."Id", p1."CreatedAt", p1."EffectiveDate", p1."Name", p1."Status", p0."Id", p0."PriceListId", p0."ServiceCode", p0."ServiceName", p0."UnitPrice"&#xD;
+      FROM (&#xD;
+          SELECT p."Id", p."CreatedAt", p."EffectiveDate", p."Name", p."Status"&#xD;
+          FROM "PriceLists" AS p&#xD;
+          WHERE p."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS p1&#xD;
+      LEFT JOIN "PriceItems" AS p0 ON p1."Id" = p0."PriceListId"&#xD;
+      ORDER BY p1."Id"&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: Don gi� d?ch v? (UnitPrice) ph?i l?n hon 0.&#xD;
+      QTKD.Api.Exceptions.BusinessRuleException: Don gi� d?ch v? (UnitPrice) ph?i l?n hon 0.&#xD;
+         at QTKD.Api.Services.PriceListService.AddItemAsync(Int32 priceListId, AddPriceItemRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\PriceListService.cs:line 107&#xD;
+         at QTKD.Api.Controllers.PriceListsController.AddItem(Int32 id, AddPriceItemRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\PriceListsController.cs:line 76&#xD;
+         at lambda_method212(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeInnerFilterAsync&gt;g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM "PriceItems" AS p&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM "PriceItems" AS p&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT p1."Id", p1."CreatedAt", p1."EffectiveDate", p1."Name", p1."Status", p0."Id", p0."PriceListId", p0."ServiceCode", p0."ServiceName", p0."UnitPrice"&#xD;
+      FROM (&#xD;
+          SELECT p."Id", p."CreatedAt", p."EffectiveDate", p."Name", p."Status"&#xD;
+          FROM "PriceLists" AS p&#xD;
+          WHERE p."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS p1&#xD;
+      LEFT JOIN "PriceItems" AS p0 ON p1."Id" = p0."PriceListId"&#xD;
+      ORDER BY p1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@priceListId='?' (DbType = Int32), @normalized='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "PriceItems" AS p&#xD;
+          WHERE p."PriceListId" = @priceListId AND lower(p."ServiceCode") = @normalized)&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: Ma d?ch v? 'SRV-TRANS-01' da t?n t?i trong b?ng gi� Id = 1.&#xD;
+      QTKD.Api.Exceptions.ConflictException: Ma d?ch v? 'SRV-TRANS-01' da t?n t?i trong b?ng gi� Id = 1.&#xD;
+         at QTKD.Api.Services.PriceListService.AddItemAsync(Int32 priceListId, AddPriceItemRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\PriceListService.cs:line 112&#xD;
+         at QTKD.Api.Controllers.PriceListsController.AddItem(Int32 id, AddPriceItemRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\PriceListsController.cs:line 76&#xD;
+         at lambda_method212(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeInnerFilterAsync&gt;g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM "PriceItems" AS p&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Address", "CreatedAt", "Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."CreatedAt", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@created_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."CreatedAt", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @created_Id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Address", "CreatedAt", "Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@normalized='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE lower(c."ContractNo") = @normalized)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."CreatedAt", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?', @p4='?' (DbType = DateTime), @p5='?' (DbType = DateTime), @p6='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("ContractNo", "CreatedAt", "CustomerId", "Description", "EndDate", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)&#xD;
+      RETURNING "Id", "TotalValue";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: Vi ph?m CTR-02: H?p d?ng 'HD-DEMO-3B4A6950' chua d? di?u ki?n g?i tr�nh duy?t: Thi?u ng�y b?t d?u hi?u l?c (StartDate); Thi?u ng�y k?t th�c hi?u l?c (EndDate); Thi?u n?i dung m� t? h?p d?ng b?t bu?c (Description); T?ng gi� tr? h?p d?ng (TotalValue) ph?i l?n hon 0.&#xD;
+      QTKD.Api.Exceptions.BusinessRuleException: Vi ph?m CTR-02: H?p d?ng 'HD-DEMO-3B4A6950' chua d? di?u ki?n g?i tr�nh duy?t: Thi?u ng�y b?t d?u hi?u l?c (StartDate); Thi?u ng�y k?t th�c hi?u l?c (EndDate); Thi?u n?i dung m� t? h?p d?ng b?t bu?c (Description); T?ng gi� tr? h?p d?ng (TotalValue) ph?i l?n hon 0.&#xD;
+         at QTKD.Api.Services.ContractService.SubmitAsync(Int32 id) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ContractService.cs:line 165&#xD;
+         at QTKD.Api.Controllers.ContractsController.Submit(Int32 id) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\ContractsController.cs:line 81&#xD;
+         at lambda_method565(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeInnerFilterAsync&gt;g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@normalized='?', @excludeContractId_Value='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE lower(c."ContractNo") = @normalized AND c."Id" &lt;&gt; @excludeContractId_Value)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."CreatedAt", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE "Contracts" SET "Description" = @p0, "EndDate" = @p1, "StartDate" = @p2, "TotalValue" = @p3&#xD;
+      WHERE "Id" = @p4;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE "Contracts" SET "Status" = @p0&#xD;
+      WHERE "Id" = @p1;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: H?p d?ng 'HD-DEMO-3B4A6950' (Id = 2) da ? tr?ng th�i 'PendingApproval', kh�ng th? g?i tr�nh duy?t l?p l?i.&#xD;
+      QTKD.Api.Exceptions.ConflictException: H?p d?ng 'HD-DEMO-3B4A6950' (Id = 2) da ? tr?ng th�i 'PendingApproval', kh�ng th? g?i tr�nh duy?t l?p l?i.&#xD;
+         at QTKD.Api.Services.ContractService.SubmitAsync(Int32 id) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ContractService.cs:line 142&#xD;
+         at QTKD.Api.Controllers.ContractsController.Submit(Int32 id) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\ContractsController.cs:line 81&#xD;
+         at lambda_method565(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeInnerFilterAsync&gt;g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: Vi ph?m CTR-01: Kh�ng th? s?a h?p d?ng dang ? tr?ng th�i 'PendingApproval'. Ch? cho ph�p ch?nh s?a khi h?p d?ng ? tr?ng th�i 'Draft' ho?c 'RevisionRequested'.&#xD;
+      QTKD.Api.Exceptions.BusinessRuleException: Vi ph?m CTR-01: Kh�ng th? s?a h?p d?ng dang ? tr?ng th�i 'PendingApproval'. Ch? cho ph�p ch?nh s?a khi h?p d?ng ? tr?ng th�i 'Draft' ho?c 'RevisionRequested'.&#xD;
+         at QTKD.Api.Services.ContractService.UpdateAsync(Int32 id, UpdateContractRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ContractService.cs:line 93&#xD;
+         at QTKD.Api.Controllers.ContractsController.Update(Int32 id, UpdateContractRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\ContractsController.cs:line 67&#xD;
+         at lambda_method600(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeInnerFilterAsync&gt;g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@draft_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue"&#xD;
+      FROM "Contracts" AS c&#xD;
+      WHERE c."Id" = @draft_Id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Address", "CreatedAt", "Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@normalized='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE lower(c."ContractNo") = @normalized)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."CreatedAt", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?', @p4='?' (DbType = DateTime), @p5='?' (DbType = DateTime), @p6='?', @p7='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("ContractNo", "CreatedAt", "CustomerId", "Description", "EndDate", "StartDate", "Status", "TotalValue")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE "Contracts" SET "Status" = @p0&#xD;
+      WHERE "Id" = @p1;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: Vi ph?m CTR-01: Kh�ng th? s?a h?p d?ng dang ? tr?ng th�i 'PendingApproval'. Ch? cho ph�p ch?nh s?a khi h?p d?ng ? tr?ng th�i 'Draft' ho?c 'RevisionRequested'.&#xD;
+      QTKD.Api.Exceptions.BusinessRuleException: Vi ph?m CTR-01: Kh�ng th? s?a h?p d?ng dang ? tr?ng th�i 'PendingApproval'. Ch? cho ph�p ch?nh s?a khi h?p d?ng ? tr?ng th�i 'Draft' ho?c 'RevisionRequested'.&#xD;
+         at QTKD.Api.Services.ContractService.UpdateAsync(Int32 id, UpdateContractRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ContractService.cs:line 93&#xD;
+         at QTKD.Api.Controllers.ContractsController.Update(Int32 id, UpdateContractRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\ContractsController.cs:line 67&#xD;
+         at lambda_method600(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeInnerFilterAsync&gt;g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@created_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue"&#xD;
+      FROM "Contracts" AS c&#xD;
+      WHERE c."Id" = @created_Id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Address", "CreatedAt", "Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@normalized='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE lower(c."ContractNo") = @normalized)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."CreatedAt", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?', @p4='?' (DbType = DateTime), @p5='?' (DbType = DateTime), @p6='?', @p7='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("ContractNo", "CreatedAt", "CustomerId", "Description", "EndDate", "StartDate", "Status", "TotalValue")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE "Contracts" SET "Status" = @p0&#xD;
+      WHERE "Id" = @p1;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@created_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue"&#xD;
+      FROM "Contracts" AS c&#xD;
+      WHERE c."Id" = @created_Id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Address", "CreatedAt", "Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: Vi ph?m CTR-03: Kh�ng du?c kh?i t?o h?p d?ng tr?c ti?p ? tr?ng th�i 'Approved'. H?p d?ng m?i ph?i b?t d?u ? tr?ng th�i 'Draft'.&#xD;
+      QTKD.Api.Exceptions.BusinessRuleException: Vi ph?m CTR-03: Kh�ng du?c kh?i t?o h?p d?ng tr?c ti?p ? tr?ng th�i 'Approved'. H?p d?ng m?i ph?i b?t d?u ? tr?ng th�i 'Draft'.&#xD;
+         at QTKD.Api.Services.ContractService.ValidateInitialStatusForCreate(String requestedStatus) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ContractService.cs:line 227&#xD;
+         at QTKD.Api.Services.ContractService.CreateAsync(CreateContractRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ContractService.cs:line 45&#xD;
+         at QTKD.Api.Controllers.ContractsController.Create(CreateContractRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\ContractsController.cs:line 52&#xD;
+         at lambda_method465(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@directCreateNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."ContractNo" = @directCreateNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@normalized='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE lower(c."ContractNo") = @normalized)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."CreatedAt", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?', @p4='?' (DbType = DateTime), @p5='?' (DbType = DateTime), @p6='?', @p7='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("ContractNo", "CreatedAt", "CustomerId", "Description", "EndDate", "StartDate", "Status", "TotalValue")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: Vi ph?m CTR-03: Kh�ng du?c chuy?n h?p d?ng th?ng t? 'Draft' sang 'Approved'. Vui l�ng ho�n t?t th�ng tin v� g?i POST /api/contracts/5/submit d? chuy?n sang 'PendingApproval'.&#xD;
+      QTKD.Api.Exceptions.BusinessRuleException: Vi ph?m CTR-03: Kh�ng du?c chuy?n h?p d?ng th?ng t? 'Draft' sang 'Approved'. Vui l�ng ho�n t?t th�ng tin v� g?i POST /api/contracts/5/submit d? chuy?n sang 'PendingApproval'.&#xD;
+         at QTKD.Api.Services.ContractService.ValidateRequestedStatusOnUpdate(String currentStatus, String requestedStatus, Int32 contractId) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ContractService.cs:line 254&#xD;
+         at QTKD.Api.Services.ContractService.UpdateAsync(Int32 id, UpdateContractRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ContractService.cs:line 99&#xD;
+         at QTKD.Api.Controllers.ContractsController.Update(Int32 id, UpdateContractRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\ContractsController.cs:line 67&#xD;
+         at lambda_method600(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeInnerFilterAsync&gt;g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@draftContract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue"&#xD;
+      FROM "Contracts" AS c&#xD;
+      WHERE c."Id" = @draftContract_Id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Address", "CreatedAt", "Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@normalized='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE lower(c."ContractNo") = @normalized)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."CreatedAt", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?', @p4='?' (DbType = DateTime), @p5='?' (DbType = DateTime), @p6='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("ContractNo", "CreatedAt", "CustomerId", "Description", "EndDate", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)&#xD;
+      RETURNING "Id", "TotalValue";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: Vi ph?m CTR-02: H?p d?ng 'HD-TC05-DE12D11E' chua d? di?u ki?n g?i tr�nh duy?t: Thi?u ng�y b?t d?u hi?u l?c (StartDate); Thi?u ng�y k?t th�c hi?u l?c (EndDate); Thi?u n?i dung m� t? h?p d?ng b?t bu?c (Description); T?ng gi� tr? h?p d?ng (TotalValue) ph?i l?n hon 0.&#xD;
+      QTKD.Api.Exceptions.BusinessRuleException: Vi ph?m CTR-02: H?p d?ng 'HD-TC05-DE12D11E' chua d? di?u ki?n g?i tr�nh duy?t: Thi?u ng�y b?t d?u hi?u l?c (StartDate); Thi?u ng�y k?t th�c hi?u l?c (EndDate); Thi?u n?i dung m� t? h?p d?ng b?t bu?c (Description); T?ng gi� tr? h?p d?ng (TotalValue) ph?i l?n hon 0.&#xD;
+         at QTKD.Api.Services.ContractService.SubmitAsync(Int32 id) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ContractService.cs:line 165&#xD;
+         at QTKD.Api.Controllers.ContractsController.Submit(Int32 id) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\ContractsController.cs:line 81&#xD;
+         at lambda_method565(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeInnerFilterAsync&gt;g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@created_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue"&#xD;
+      FROM "Contracts" AS c&#xD;
+      WHERE c."Id" = @created_Id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM "Customers" AS c&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: T�n kh�ch h�ng (Name) l� b?t bu?c v� kh�ng du?c d? tr?ng.&#xD;
+      QTKD.Api.Exceptions.BadRequestException: T�n kh�ch h�ng (Name) l� b?t bu?c v� kh�ng du?c d? tr?ng.&#xD;
+         at QTKD.Api.Services.ValidationHelper.RequireText(String value, String fieldLabel, Int32 maxLength) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ValidationHelper.cs:line 16&#xD;
+         at QTKD.Api.Services.CustomerService.CreateAsync(CreateCustomerRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\CustomerService.cs:line 42&#xD;
+         at QTKD.Api.Controllers.CustomersController.Create(CreateCustomerRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\CustomersController.cs:line 49&#xD;
+         at lambda_method348(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM "Customers" AS c&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Address", "CreatedAt", "Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@normalized='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE lower(c."ContractNo") = @normalized)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."CreatedAt", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?', @p4='?' (DbType = DateTime), @p5='?' (DbType = DateTime), @p6='?', @p7='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("ContractNo", "CreatedAt", "CustomerId", "Description", "EndDate", "StartDate", "Status", "TotalValue")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE "Contracts" SET "Status" = @p0&#xD;
+      WHERE "Id" = @p1;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: H?p d?ng 'HD-TC08-FE85F01C' (Id = 7) da ? tr?ng th�i 'PendingApproval', kh�ng th? g?i tr�nh duy?t l?p l?i.&#xD;
+      QTKD.Api.Exceptions.ConflictException: H?p d?ng 'HD-TC08-FE85F01C' (Id = 7) da ? tr?ng th�i 'PendingApproval', kh�ng th? g?i tr�nh duy?t l?p l?i.&#xD;
+         at QTKD.Api.Services.ContractService.SubmitAsync(Int32 id) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ContractService.cs:line 142&#xD;
+         at QTKD.Api.Controllers.ContractsController.Submit(Int32 id) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\ContractsController.cs:line 81&#xD;
+         at lambda_method565(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeInnerFilterAsync&gt;g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue"&#xD;
+      FROM "Contracts" AS c&#xD;
+      WHERE c."ContractNo" = @contractNo&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Address", "CreatedAt", "Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@normalized='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE lower(c."ContractNo") = @normalized)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."CreatedAt", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?', @p4='?' (DbType = DateTime), @p5='?' (DbType = DateTime), @p6='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("ContractNo", "CreatedAt", "CustomerId", "Description", "EndDate", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)&#xD;
+      RETURNING "Id", "TotalValue";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue", c0."Id", c0."Address", c0."CreatedAt", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM "Contracts" AS c&#xD;
+      INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@normalized='?', @excludeContractId_Value='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE lower(c."ContractNo") = @normalized AND c."Id" &lt;&gt; @excludeContractId_Value)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."CreatedAt", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE "Contracts" SET "Description" = @p0, "EndDate" = @p1, "StartDate" = @p2, "TotalValue" = @p3&#xD;
+      WHERE "Id" = @p4;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@created_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."Description", c."EndDate", c."StartDate", c."Status", c."TotalValue"&#xD;
+      FROM "Contracts" AS c&#xD;
+      WHERE c."Id" = @created_Id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM "Customers" AS c&#xD;
+warn: QTKD.Api.Exceptions.GlobalExceptionHandler[0]&#xD;
+      AppException caught: T�n kh�ch h�ng (Name) l� b?t bu?c v� kh�ng du?c d? tr?ng.&#xD;
+      QTKD.Api.Exceptions.BadRequestException: T�n kh�ch h�ng (Name) l� b?t bu?c v� kh�ng du?c d? tr?ng.&#xD;
+         at QTKD.Api.Services.ValidationHelper.RequireText(String value, String fieldLabel, Int32 maxLength) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\ValidationHelper.cs:line 16&#xD;
+         at QTKD.Api.Services.CustomerService.CreateAsync(CreateCustomerRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Services\CustomerService.cs:line 42&#xD;
+         at QTKD.Api.Controllers.CustomersController.Create(CreateCustomerRequest request) in D:\HCMUS\Nam 4\HTTT HD\Lab\Phase 2\src\QTKD.Api\Controllers\CustomersController.cs:line 49&#xD;
+         at lambda_method348(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM "Customers" AS c&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[xUnit.net 00:00:05.95]   Finished:    QTKD.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
