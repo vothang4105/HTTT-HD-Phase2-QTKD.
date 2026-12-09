@@ -1,6 +1,7 @@
 ## .NET Core
 bin/
 obj/
+TestResults/
 *.user
 *.suo
 .vs/
@@ -17,10 +18,12 @@ Desktop.ini
 *.local.json
 appsettings.*.json
 !appsettings.Development.json
+!appsettings.Testing.json
 !appsettings.json
 
 ## Local docs / assignment files (not pushed to repo)
 TH_Phase2_QTKD.pdf
 docs/DEMO_SCRIPT_WEEK05.md
 docs/DEMO_SCRIPT_WEEK06.md
+docs/DEMO_SCRIPT_WEEK07.md
 submission/
