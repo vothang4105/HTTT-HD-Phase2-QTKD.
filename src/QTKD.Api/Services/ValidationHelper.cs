@@ -51,12 +51,27 @@ internal static partial class ValidationHelper
 
         if (!MailAddress.TryCreate(normalized, out var parsed) ||
             !string.Equals(parsed.Address, normalized, StringComparison.OrdinalIgnoreCase) ||
-            !normalized.Contains('.'))
+            !IsValidEmailHost(parsed.Host))
         {
             throw new BadRequestException("Định dạng Email không hợp lệ.");
         }
 
         return normalized;
+    }
+
+    private static bool IsValidEmailHost(string host)
+    {
+        if (string.IsNullOrWhiteSpace(host) ||
+            !host.Contains('.') ||
+            host.StartsWith('.') ||
+            host.EndsWith('.') ||
+            host.Contains(".."))
+        {
+            return false;
+        }
+
+        var labels = host.Split('.');
+        return labels.All(label => label.Length > 0) && labels[^1].Length >= 2;
     }
 
     public static string? ValidateOptionalPhone(string? phone)

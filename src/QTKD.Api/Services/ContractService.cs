@@ -256,7 +256,7 @@ public class ContractService : IContractService
                 $"Vui lòng hoàn tất thông tin và gọi POST /api/contracts/{contractId}/submit để chuyển sang '{ContractStatus.PendingApproval}'.");
         }
 
-        if (!string.Equals(trimmed, currentStatus, StringComparison.Ordinal))
+        if (!string.Equals(trimmed, currentStatus, StringComparison.OrdinalIgnoreCase))
         {
             throw new BusinessRuleException(
                 $"Không thể thay đổi trạng thái từ '{currentStatus}' sang '{trimmed}' qua API cập nhật. " +

@@ -8,7 +8,11 @@ using QTKD.Api.Services;
 var builder = WebApplication.CreateBuilder(args);
 
 // 1. Đăng ký Controllers, OpenAPI & Swagger + chuẩn hóa phản hồi lỗi model binding theo ProblemDetails
-builder.Services.AddControllers()
+builder.Services.AddControllers(options =>
+    {
+        // Cho phép chuỗi bắt buộc đi qua ValidationHelper.RequireText để trả thông báo tiếng Việt thống nhất
+        options.SuppressImplicitRequiredAttributeForNonNullableReferenceTypes = true;
+    })
     .ConfigureApiBehaviorOptions(options =>
     {
         options.InvalidModelStateResponseFactory = context =>

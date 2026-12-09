@@ -68,7 +68,10 @@ public class PriceListService : IPriceListService
             throw new NotFoundException($"Không tìm thấy bảng giá với Id = {priceListId}");
         }
 
-        return priceList.PriceItems.Select(pi => pi.ToResponse()).ToList();
+        return priceList.PriceItems
+            .OrderBy(pi => pi.Id)
+            .Select(pi => pi.ToResponse())
+            .ToList();
     }
 
     public async Task<PriceItemResponse> AddItemAsync(int priceListId, AddPriceItemRequest request)
